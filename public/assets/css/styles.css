@@ -307,9 +307,15 @@ body.dark-theme{
 }
 
 .nav__logo{
-  color: var(--white-color);
-  font-weight: var(--font-semi-bold);
-  transition: color .4s;
+  display: inline-flex;
+  align-items: center;
+  transition: opacity .4s;
+}
+
+.nav__logo-img{
+  height: 2.25rem;
+  width: auto;
+  object-fit: contain;
 }
 
 .nav__toggle,
@@ -833,9 +839,15 @@ overflow: auto;
 }
 
 .footer__logo{
-  font-size: var(--h1-font-size);
-  font-weight: var(--font-semi-bold);
+  display: inline-flex;
+  align-items: center;
   justify-self: center;
+}
+
+.footer__logo-img{
+  height: 2rem;
+  width: auto;
+  object-fit: contain;
 }
 
 .footer__links,
@@ -1130,8 +1142,8 @@ overflow: auto;
     grid-template-columns: 1fr 2fr 1fr;
     align-items: center;
   }
-  .footer__logo{
-    font-size: var(--h2-font-size);
+  .footer__logo-img{
+    height: 2.5rem;
   }
   .footer__links{
     column-gap: 3rem;

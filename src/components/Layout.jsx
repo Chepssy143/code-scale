@@ -34,7 +34,7 @@ export default function Layout() {
       >
         <nav className="nav container">
           <Link to="/" className="nav__logo">
-            Crafty-Web
+            <img src="/assets/img/code-scale-logo.png" alt="Code & Scale" className="nav__logo-img" />
           </Link>
 
           <div className={`nav__menu ${menuOpen ? 'show-menu' : ''}`} id="nav-menu">

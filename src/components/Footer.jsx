@@ -6,7 +6,7 @@ export default function Footer() {
       <div className="footer__container container grid">
         <div className="footer__content grid">
           <Link to="/" className="footer__logo">
-            Crafty-Web
+            <img src="/assets/img/code-scale-logo.png" alt="Code & Scale" className="footer__logo-img" />
           </Link>
 
           <ul className="footer__links">
@@ -44,7 +44,7 @@ export default function Footer() {
           </div>
         </div>
 
-        <span className="footer__copy">&#169; All Rights Reserved By Crafty-Web</span>
+        <span className="footer__copy">&#169; All Rights Reserved By Code &amp; Scale</span>
       </div>
     </footer>
   )

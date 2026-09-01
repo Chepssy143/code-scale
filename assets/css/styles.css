@@ -271,14 +271,16 @@ body.dark-theme{
   overflow: hidden;
   display: flex;
   justify-content: center;
-  align-items: flex-end;
+  align-items: center;
   background: linear-gradient(180deg,
               hsl(var(--hue), 90%, 80%),
               hsl(var(--hue), 90%, 30%));
 }
 
 .perfil__img{
-  width: 150px;
+  width: 120px;
+  height: auto;
+  object-fit: contain;
 }
 
 .main {
@@ -1043,7 +1045,9 @@ overflow: auto;
     border-width: 20px;
   }
   .perfil__img{
-    width: 300px;
+    width: 240px;
+    height: auto;
+    object-fit: contain;
   }
   .home__rectangle{
     width: 30vw;

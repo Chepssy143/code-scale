@@ -14,10 +14,9 @@ export default function Home() {
         <div className="home__container container grid">
           <div className="home__perfil perfil">
             <div className="perfil__content">
-              <img src="" alt="Crafty-Web" className="perfil__img" />
+              <img src="/assets/img/Code&scaleLOGO.png" alt="Code&scale" className="perfil__img" />
             </div>
           </div>
-
           <div className="home__content grid">
             <div className="home__data grid">
               <h1 className="home__name">Crafty-Web</h1>

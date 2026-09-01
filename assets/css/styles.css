@@ -18,17 +18,86 @@
       -> Click on tab (Color Conversion)
       -> Copy the color mode (HSL)
   */
-  --hue: 356;
-  --first-color: hsl(var(--hue), 100%, 65%);
-  --first-color-alt: hsl(var(--hue), 82%, 56%);
-  --first-color-light: hsl(var(--hue), 40%, 80%);
-  --title-color: hsl(var(--hue), 24%, 16%);
-  --text-color: hsl(var(--hue), 8%, 45%);
-  --text-color-light: hsl(var(--hue), 8%, 60%);
+  /* 
+  #243A5E (Midnight blue)
+    --hue: 218;
+
+    --first-color: hsl(218, 45%, 25%);
+    --first-color-alt: hsl(218, 45%, 20%);
+    --first-color-light: hsl(218, 54%, 88%);
+
+    --title-color: hsl(218, 45%, 15%);
+    --text-color: hsl(218, 25%, 35%);
+    --text-color-light: hsl(218, 15%, 55%);
+
+    --white-color: hsl(0, 0%, 100%);
+    --body-color: hsl(208, 54%, 95%);
+    --container-color: hsl(0, 0%, 100%);
+
+    --shadow-color: hsla(218, 45%, 25%, .1);
+
+  #5F86A6 (Dusty denim)
+    --hue: 209;
+
+    --first-color: hsl(209, 29%, 51%);
+    --first-color-alt: hsl(209, 29%, 43%);
+    --first-color-light: hsl(209, 54%, 88%);
+
+    --title-color: hsl(218, 45%, 15%);
+    --text-color: hsl(209, 25%, 35%);
+    --text-color-light: hsl(209, 15%, 55%);
+
+    --white-color: hsl(0, 0%, 100%);
+    --body-color: hsl(208, 54%, 95%);
+    --container-color: hsl(0, 0%, 100%);
+
+    --shadow-color: hsla(209, 29%, 30%, .1);
+
+  #CFE3F1 (powder sky)
+    --hue: 205;
+
+    --first-color: hsl(205, 54%, 88%);
+    --first-color-alt: hsl(205, 54%, 80%);
+    --first-color-light: hsl(205, 54%, 94%);
+
+    --title-color: hsl(218, 45%, 15%);
+    --text-color: hsl(205, 25%, 35%);
+    --text-color-light: hsl(205, 15%, 55%);
+
+    --white-color: hsl(0, 0%, 100%);
+    --body-color: hsl(208, 54%, 95%);
+    --container-color: hsl(0, 0%, 100%);
+
+    --shadow-color: hsla(205, 54%, 40%, .1);
+  #EDF4FA (Cloud Blue)
+    --hue: 208;
+
+    --first-color: hsl(208, 54%, 95%);
+    --first-color-alt: hsl(208, 54%, 90%);
+    --first-color-light: hsl(208, 54%, 98%);
+
+    --title-color: hsl(218, 45%, 15%);
+    --text-color: hsl(208, 25%, 35%);
+    --text-color-light: hsl(208, 15%, 55%);
+
+    --white-color: hsl(0, 0%, 100%);
+    --body-color: hsl(208, 54%, 95%);
+    --container-color: hsl(0, 0%, 100%);
+
+    --shadow-color: hsla(208, 54%, 40%, .1);
+    */
+
+  --hue: 218;
+  --first-color: hsl(var(--hue), 45%, 25%); /* #243A5E */
+  --first-color-alt: hsl(var(--hue),29%, 51%);    /* #5F86A6 */
+  --first-color-light: hsl(var(--hue), 54%, 88%);  /* #CFE3F1 */
+  --title-color: hsl(var(--hue), 45%, 15%);
+  --text-color: hsl(var(--hue), 25%, 35%);
+  --text-color-light: hsl(var(--hue), 15%, 55%);
   --white-color: hsl(0, 0%, 100%);
-  --body-color: hsl(0, 0%, 100%);
+  --body-color: hsl(208, 54%, 95%);         /* #EDF4FA */
   --container-color: hsl(0, 0%, 100%);
-  --shadow-color: hsla(var(--hue), 90%, 30%, .1);
+  --shadow-color: hsla(var(--hue), 45%, 25% .1);
 
   /*========== Font and typography ==========*/
   /*.5rem = 8px | 1rem = 16px ...*/

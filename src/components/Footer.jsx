@@ -31,7 +31,7 @@ export default function Footer() {
             <a href="https://www.facebook.com/" target="_blank" rel="noreferrer" className="footer__social-link">
               <i className="ri-facebook-circle-fill"></i>
             </a>
-            <a href="https://www.instagram.com/" target="_blank" rel="noreferrer" className="footer__social-link">
+            <a href="https://www.instagram.com/code.n.scale/" target="_blank" rel="noreferrer" className="footer__social-link">
               <i className="ri-instagram-fill"></i>
             </a>
             <a href="https://twitter.com/" target="_blank" rel="noreferrer" className="footer__social-link">

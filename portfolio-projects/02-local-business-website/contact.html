@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Summit Home Services for a quote or emergency service.">
+  <title>Contact — Summit Home Services</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Libre+Baskerville:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header" id="header">
+    <div class="header__bar">
+      <p>24/7 emergency line: <a href="tel:+15145550182">(514) 555-0182</a></p>
+    </div>
+    <nav class="nav">
+      <a href="index.html" class="nav__brand">Summit<span>Home</span></a>
+
+      <div class="nav__menu" id="nav-menu">
+        <ul class="nav__list">
+          <li><a href="index.html" class="nav__link">Home</a></li>
+          <li><a href="services.html" class="nav__link">Services</a></li>
+          <li><a href="about.html" class="nav__link">About</a></li>
+          <li><a href="contact.html" class="nav__link nav__link--active">Contact</a></li>
+        </ul>
+        <a href="contact.html" class="nav__cta">Get a quote</a>
+      </div>
+
+      <button class="nav__toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero section">
+      <div class="page-hero__content reveal">
+        <p class="eyebrow">Contact</p>
+        <h1 class="page-hero__title">Tell us what you need — we'll handle the rest.</h1>
+        <p class="page-hero__text">Request a quote, schedule a visit, or call our 24/7 emergency line.</p>
+      </div>
+    </section>
+
+    <section class="contact section">
+      <div class="contact__layout">
+        <div class="contact__info reveal">
+          <h2>Get in touch</h2>
+          <ul class="contact__list">
+            <li>
+              <strong>Phone</strong>
+              <a href="tel:+15145550182">(514) 555-0182</a>
+            </li>
+            <li>
+              <strong>Email</strong>
+              <a href="mailto:hello@summithome.example">hello@summithome.example</a>
+            </li>
+            <li>
+              <strong>Office</strong>
+              <span>4820 Rue Langelier<br>Montreal, QC H1M 2A4</span>
+            </li>
+            <li>
+              <strong>Service area</strong>
+              <span>Montreal, Laval, South Shore &amp; surrounding areas</span>
+            </li>
+          </ul>
+        </div>
+
+        <form class="contact__form reveal" id="contact-form">
+          <label class="field">
+            <span>Full name</span>
+            <input type="text" name="name" required placeholder="Your name" autocomplete="name">
+          </label>
+          <label class="field">
+            <span>Email</span>
+            <input type="email" name="email" required placeholder="you@email.com" autocomplete="email">
+          </label>
+          <label class="field">
+            <span>Service needed</span>
+            <select name="service" required>
+              <option value="">Select a service</option>
+              <option value="plumbing">Plumbing</option>
+              <option value="hvac">Heating &amp; AC</option>
+              <option value="electrical">Electrical</option>
+              <option value="emergency">Emergency</option>
+            </select>
+          </label>
+          <label class="field">
+            <span>Message</span>
+            <textarea name="message" rows="4" required placeholder="Describe the issue or project"></textarea>
+          </label>
+          <button type="submit" class="btn btn--primary btn--full">Send request</button>
+          <p class="contact__note" id="contact-note" hidden>Thanks — we'll contact you within the hour.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__grid">
+      <div>
+        <a href="index.html" class="footer__brand">Summit<span>Home</span></a>
+        <p class="footer__text">Licensed home services for Montreal families since 2009.</p>
+      </div>
+      <div>
+        <h3>Pages</h3>
+        <ul>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Hours</h3>
+        <p>Mon – Fri: 7:00 – 19:00<br>Sat: 8:00 – 16:00<br>Emergency: 24/7</p>
+      </div>
+    </div>
+    <p class="footer__copy">Crafty-Web portfolio project</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

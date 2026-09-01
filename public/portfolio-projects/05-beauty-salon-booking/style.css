@@ -1,0 +1,31 @@
+:root{--bg:#fdf8f6;--ink:#2d2420;--rose:#c9a89a;--rose-deep:#a67c6d;--blush:#f5ebe6;--font-d:"Cormorant Garamond",serif;--font-b:"Lato",sans-serif;--max:1000px;--space:clamp(1.25rem,4vw,2.5rem)}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--font-b);background:var(--bg);color:var(--ink);line-height:1.65;font-weight:300}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit;text-decoration:none}
+input,select,button{font:inherit}
+.header{max-width:var(--max);margin:0 auto;padding:1.5rem var(--space);display:flex;justify-content:space-between;align-items:center}
+.logo{font-family:var(--font-d);font-size:1.75rem;font-weight:600;letter-spacing:.05em}
+nav{display:flex;gap:1.5rem;font-size:.9rem}
+nav a{color:var(--rose-deep)}
+.hero{max-width:var(--max);margin:0 auto;padding:3rem var(--space);display:grid;gap:2rem;align-items:center}
+.tag{font-size:.75rem;letter-spacing:.2em;text-transform:uppercase;color:var(--rose-deep);margin-bottom:.75rem}
+.hero h1{font-family:var(--font-d);font-size:clamp(2.2rem,5vw,3.5rem);font-weight:500;line-height:1.15;margin-bottom:1rem}
+.hero__text p{margin-bottom:1.5rem;color:#5a4a44}
+.btn{display:inline-block;padding:.85rem 2rem;background:var(--rose-deep);color:#fff;font-weight:600;font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;transition:background .2s}
+.btn:hover{background:var(--ink)}
+.btn--full{width:100%;border:none;cursor:pointer}
+.hero__img{aspect-ratio:4/3;border-radius:2px;overflow:hidden}
+.services,.book{max-width:var(--max);margin:0 auto;padding:4rem var(--space)}
+.services h2,.book h2{font-family:var(--font-d);font-size:2.25rem;text-align:center;margin-bottom:2rem;font-weight:500}
+.svc-grid{display:grid;gap:1rem}
+.svc-grid article{background:var(--blush);padding:1.75rem;text-align:center}
+.svc-grid h3{font-family:var(--font-d);font-size:1.35rem;margin-bottom:.35rem}
+.svc-grid p{font-size:.88rem;color:#6a5a54;margin-bottom:.5rem}
+.svc-grid span{font-size:.8rem;font-weight:600;color:var(--rose-deep)}
+.book{background:var(--blush)}
+.book form{max-width:400px;margin:0 auto;display:grid;gap:.85rem}
+.book input,.book select{padding:.85rem;border:1px solid rgba(45,36,32,.15);background:#fff}
+#book-msg{text-align:center;color:var(--rose-deep);font-size:.9rem}
+footer{text-align:center;padding:2rem;font-size:.8rem;color:var(--rose-deep)}
+@media(min-width:768px){.hero{grid-template-columns:1fr 1fr}.svc-grid{grid-template-columns:repeat(4,1fr)}}

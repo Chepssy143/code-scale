@@ -1,0 +1,29 @@
+:root{--bg:#faf9f7;--ink:#111;--muted:#666;--accent:#c45c3e;--font-d:"Playfair Display",serif;--font-b:"Outfit",sans-serif;--max:1000px;--space:clamp(1.25rem,4vw,2.5rem)}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--font-b);background:var(--bg);color:var(--ink);line-height:1.6}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit;text-decoration:none}
+.header{max-width:var(--max);margin:0 auto;padding:1.5rem var(--space);display:flex;justify-content:space-between;align-items:center}
+.logo{font-family:var(--font-d);font-size:1.25rem;font-weight:700}
+nav{display:flex;gap:1.5rem;font-size:.9rem}
+nav a{color:var(--muted);transition:color .2s}
+nav a:hover{color:var(--ink)}
+.hero{max-width:var(--max);margin:0 auto;padding:6rem var(--space) 4rem}
+.label{font-size:.75rem;letter-spacing:.15em;text-transform:uppercase;color:var(--accent);margin-bottom:1rem}
+.hero h1{font-family:var(--font-d);font-size:clamp(2.5rem,6vw,4.5rem);line-height:1.1;font-weight:500;margin-bottom:1.25rem}
+.hero h1 em{font-style:italic;color:var(--accent)}
+.lead{max-width:28rem;color:var(--muted);margin-bottom:2rem;font-size:1.1rem}
+.btn{display:inline-block;padding:.85rem 1.75rem;background:var(--ink);color:var(--bg);font-weight:500;font-size:.9rem;transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-2px);background:#333}
+.work,.about,.contact{max-width:var(--max);margin:0 auto;padding:4rem var(--space)}
+.work h2,.about h2,.contact h2{font-family:var(--font-d);font-size:2rem;margin-bottom:2rem}
+.grid{display:grid;gap:1.5rem}
+.grid article img{aspect-ratio:4/3;margin-bottom:1rem}
+.grid h3{font-size:1.1rem;margin-bottom:.25rem}
+.grid p{font-size:.88rem;color:var(--muted)}
+.about{background:#f0eeeb}
+.about__inner{max-width:32rem}
+.contact{text-align:center;padding-bottom:6rem}
+.contact h2{margin-bottom:1.5rem}
+footer{text-align:center;padding:2rem;font-size:.8rem;color:var(--muted)}
+@media(min-width:720px){.grid{grid-template-columns:repeat(3,1fr)}}

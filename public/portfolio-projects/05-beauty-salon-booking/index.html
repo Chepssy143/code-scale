@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lumière Salon — Beauty &amp; Wellness</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Lato:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <a href="#" class="logo">Lumière</a>
+    <nav><a href="#services">Services</a><a href="#book">Book</a></nav>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero__text">
+        <p class="tag">Beauty &amp; Wellness</p>
+        <h1>Where elegance meets expertise.</h1>
+        <p>Hair, skin, and nail care in a serene downtown studio.</p>
+        <a href="#book" class="btn">Book appointment</a>
+      </div>
+      <div class="hero__img">
+        <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1200&q=80" alt="Salon interior">
+      </div>
+    </section>
+    <section class="services" id="services">
+      <h2>Our services</h2>
+      <div class="svc-grid">
+        <article><h3>Hair styling</h3><p>Cut, colour, treatments</p><span>from $65</span></article>
+        <article><h3>Facials</h3><p>Custom skincare rituals</p><span>from $90</span></article>
+        <article><h3>Nails</h3><p>Manicure &amp; pedicure</p><span>from $45</span></article>
+        <article><h3>Massage</h3><p>Relaxation &amp; deep tissue</p><span>from $80</span></article>
+      </div>
+    </section>
+    <section class="book" id="book">
+      <h2>Book your visit</h2>
+      <form id="book-form">
+        <input type="text" name="name" placeholder="Your name" required>
+        <input type="email" name="email" placeholder="Email" required>
+        <select name="service" required>
+          <option value="">Select service</option>
+          <option>Hair styling</option>
+          <option>Facials</option>
+          <option>Nails</option>
+          <option>Massage</option>
+        </select>
+        <input type="date" name="date" required>
+        <button type="submit" class="btn btn--full">Request booking</button>
+        <p id="book-msg" hidden>Thank you! We'll confirm your appointment shortly.</p>
+      </form>
+    </section>
+  </main>
+  <footer><p>Crafty-Web portfolio project</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>

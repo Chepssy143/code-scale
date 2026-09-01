@@ -1,0 +1,23 @@
+{
+  "name": "craftyweb",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Crafty-Web portfolio site",
+  "scripts": {
+    "dev": "vite",
+    "start": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@emailjs/browser": "^4.4.1",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "react-router-dom": "^7.6.0",
+    "swiper": "^11.2.8"
+  },
+  "devDependencies": {
+    "vite": "^6.3.5"
+  }
+}

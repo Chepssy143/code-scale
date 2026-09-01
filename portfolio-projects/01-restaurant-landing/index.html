@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Brasa — wood-fired Mediterranean kitchen. Reserve a table.">
+  <title>Brasa — Wood-Fired Kitchen</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header" id="header">
+    <nav class="nav">
+      <a href="#top" class="nav__brand">Brasa</a>
+
+      <div class="nav__menu" id="nav-menu">
+        <ul class="nav__list">
+          <li><a href="#menu" class="nav__link">Menu</a></li>
+          <li><a href="#story" class="nav__link">Story</a></li>
+          <li><a href="#visit" class="nav__link">Visit</a></li>
+        </ul>
+        <a href="#visit" class="nav__cta">Reserve</a>
+      </div>
+
+      <button class="nav__toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero__media" aria-hidden="true">
+        <img
+          src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=2000&q=80"
+          alt=""
+          class="hero__img"
+        >
+        <div class="hero__veil"></div>
+      </div>
+
+      <div class="hero__content">
+        <p class="hero__brand">Brasa</p>
+        <h1 class="hero__title">Fire, salt,<br>and slow evenings.</h1>
+        <p class="hero__text">A wood-fired Mediterranean kitchen in the heart of the city.</p>
+        <div class="hero__actions">
+          <a href="#visit" class="btn btn--primary">Reserve a table</a>
+          <a href="#menu" class="btn btn--ghost">View the menu</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="menu section" id="menu">
+      <div class="section__intro reveal">
+        <p class="eyebrow">From the hearth</p>
+        <h2 class="section__title">Signature plates</h2>
+        <p class="section__lead">Seasonal dishes built around charcoal, citrus, and olive oil.</p>
+      </div>
+
+      <div class="menu__grid">
+        <article class="dish reveal">
+          <div class="dish__media">
+            <img
+              src="https://images.unsplash.com/photo-1544025162-d7669022389e?auto=format&fit=crop&w=1200&q=80"
+              alt="Charred ribeye with herbs"
+            >
+          </div>
+          <div class="dish__body">
+            <h3 class="dish__name">Charred ribeye</h3>
+            <p class="dish__desc">Dry-aged beef, smoked butter, roasted bone marrow.</p>
+            <span class="dish__price">42</span>
+          </div>
+        </article>
+
+        <article class="dish reveal">
+          <div class="dish__media">
+            <img
+              src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1200&q=80"
+              alt="Wood-fired octopus"
+            >
+          </div>
+          <div class="dish__body">
+            <h3 class="dish__name">Wood-fired octopus</h3>
+            <p class="dish__desc">Lemon, paprika oil, crushed chickpeas, parsley.</p>
+            <span class="dish__price">28</span>
+          </div>
+        </article>
+
+        <article class="dish reveal">
+          <div class="dish__media">
+            <img
+              src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=1200&q=80"
+              alt="Garden greens with citrus"
+            >
+          </div>
+          <div class="dish__body">
+            <h3 class="dish__name">Citrus garden greens</h3>
+            <p class="dish__desc">Bitter leaves, fennel, orange, toasted almonds.</p>
+            <span class="dish__price">16</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="story section" id="story">
+      <div class="story__layout">
+        <div class="story__media reveal">
+          <img
+            src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1400&q=80"
+            alt="Warm dining room at Brasa"
+          >
+        </div>
+        <div class="story__content reveal">
+          <p class="eyebrow">Our kitchen</p>
+          <h2 class="section__title">Cooked over live fire</h2>
+          <p class="story__text">
+            Brasa started as a small open-fire kitchen. We still cook that way —
+            whole fish, vegetables, and bread pulled straight from the coals.
+          </p>
+          <p class="story__text">
+            Come for dinner. Stay for the glow of the hearth and a glass of something good.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="visit section" id="visit">
+      <div class="visit__panel reveal">
+        <div class="visit__info">
+          <p class="eyebrow">Visit us</p>
+          <h2 class="section__title">Reserve your evening</h2>
+          <p class="visit__address">184 Ember Lane<br>Downtown</p>
+          <ul class="visit__hours">
+            <li><span>Tue – Thu</span><span>5:30 – 10:00</span></li>
+            <li><span>Fri – Sat</span><span>5:30 – 11:00</span></li>
+            <li><span>Sun</span><span>5:00 – 9:00</span></li>
+          </ul>
+          <a href="mailto:hello@brasa.example" class="visit__email">hello@brasa.example</a>
+        </div>
+
+        <form class="reserve" id="reserve-form">
+          <label class="field">
+            <span>Name</span>
+            <input type="text" name="name" required autocomplete="name" placeholder="Your name">
+          </label>
+          <label class="field">
+            <span>Email</span>
+            <input type="email" name="email" required autocomplete="email" placeholder="you@email.com">
+          </label>
+          <div class="field-row">
+            <label class="field">
+              <span>Guests</span>
+              <select name="guests" required>
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+                <option value="6">6+</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>Date</span>
+              <input type="date" name="date" required>
+            </label>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full">Request reservation</button>
+          <p class="reserve__note" id="reserve-note" hidden>Thanks — we’ll confirm your table shortly.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a href="#top" class="footer__brand">Brasa</a>
+    <p class="footer__copy">Crafty-Web portfolio project</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

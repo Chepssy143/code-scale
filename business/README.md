@@ -44,13 +44,26 @@ business/
 
 Update contact details in templates before sending to clients.
 
-## Converting to .docx
+## Converting to .docx / PDF
 
-All templates are Markdown (`.md`) for easy editing in Cursor/VS Code. To get `.docx`:
+**Pre-built branded files** (logo + Code & Scale header/footer):
 
-- **Word:** File → Open → select `.md` file → Save As `.docx`
-- **Google Docs:** Upload `.md` or paste content → Download as Word
-- **Pandoc:** `pandoc template.md -o template.docx`
+```
+business/docx/   ← Word documents (ready to send)
+business/pdf/    ← PDF versions
+```
+
+### Regenerate after editing templates
+
+```bash
+python business/scripts/generate-docx.py
+python business/scripts/generate-pdf.py
+```
+
+### Manual conversion (alternative)
+
+- **Word:** Open any `.md` file → Save As `.docx`
+- **Google Docs:** Upload `.md` or paste content → Download as Word/PDF
 
 ## Legal note
 

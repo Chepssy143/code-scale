@@ -12,12 +12,14 @@ export default function Home() {
         <div className="home__rectangle"></div>
 
         <div className="home__container container grid">
-          <div className="home__brand">
-            <img
-              src="/assets/img/code-scale-logo-round.png"
-              alt="Code & Scale"
-              className="home__logo"
-            />
+          <div className="home__perfil perfil">
+            <div className="perfil__content">
+              <img
+                src="/assets/img/code-scale-logo-round-trs.png"
+                alt="Code & Scale"
+                className="perfil__img"
+              />
+            </div>
           </div>
           <div className="home__content grid">
             <div className="home__data grid">

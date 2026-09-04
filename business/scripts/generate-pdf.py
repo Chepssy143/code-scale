@@ -9,7 +9,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent.parent
-LOGO = ROOT / "assets" / "img" / "code-scale-logo-round.png"
+LOGO = ROOT / "assets" / "img" / "code-scale-logo-round-trs.png"
 BUSINESS = ROOT / "business"
 
 AGENCY = {

@@ -7,7 +7,7 @@ export default function Footer() {
         <div className="footer__content grid">
           <Link to="/" className="footer__logo">
             <img
-              src="/assets/img/code-scale-logo-round.png"
+              src="/assets/img/code-scale-logo-round-trs.png"
               alt="Code & Scale"
               className="footer__logo-img"
             />

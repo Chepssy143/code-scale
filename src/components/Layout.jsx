@@ -35,7 +35,7 @@ export default function Layout() {
         <nav className="nav container">
           <Link to="/" className="nav__logo">
             <img
-              src="/assets/img/code-scale-logo-round.png"
+              src="/assets/img/code-scale-logo-round-trs.png"
               alt="Code & Scale"
               className="nav__logo-img"
             />

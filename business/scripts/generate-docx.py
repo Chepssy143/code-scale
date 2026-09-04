@@ -14,7 +14,7 @@ from docx.oxml.ns import qn
 from docx.shared import Inches, Pt, RGBColor
 
 ROOT = Path(__file__).resolve().parent.parent.parent
-LOGO = ROOT / "assets" / "img" / "code-scale-logo.png"
+LOGO = ROOT / "assets" / "img" / "code-scale-logo-round.png"
 BUSINESS = ROOT / "business"
 
 # Brand colors

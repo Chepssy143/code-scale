@@ -309,13 +309,19 @@ body.dark-theme{
 .nav__logo{
   display: inline-flex;
   align-items: center;
-  transition: opacity .4s;
+  transition: opacity .3s ease, transform .3s ease;
+}
+
+.nav__logo:hover{
+  opacity: .9;
+  transform: translateY(-1px);
 }
 
 .nav__logo-img{
-  height: 2.25rem;
+  height: 2.75rem;
   width: auto;
   object-fit: contain;
+  display: block;
 }
 
 .nav__toggle,
@@ -430,8 +436,29 @@ body.dark-theme{
   padding-block: 1rem 3rem;
 }
 
-.home__perfil{
+.home__brand{
   justify-self: center;
+  display: grid;
+  place-items: center;
+  width: min(100%, 280px);
+  aspect-ratio: 1;
+  padding: 1.25rem;
+  border-radius: 50%;
+  background:
+    radial-gradient(circle at 50% 40%, hsla(0, 0%, 100%, .95) 0%, hsla(0, 0%, 100%, .82) 55%, hsla(var(--hue), 90%, 96%, .55) 100%);
+  box-shadow:
+    0 0 0 10px hsla(0, 0%, 100%, .35),
+    0 0 0 18px hsla(var(--hue), 90%, 60%, .35),
+    0 18px 40px hsla(var(--hue), 70%, 30%, .22);
+}
+
+.home__logo{
+  width: 88%;
+  height: auto;
+  max-width: 220px;
+  object-fit: contain;
+  display: block;
+  filter: drop-shadow(0 8px 16px hsla(210, 50%, 20%, .12));
 }
 
 .home__content{
@@ -445,10 +472,12 @@ body.dark-theme{
 
 .home__name{
   font-size: var(--biggest-font-size);
+  letter-spacing: -.02em;
 }
 
 .home__profession{
   font-size: var(--h2-font-size);
+  color: var(--text-color);
 }
 
 .home__social{
@@ -842,12 +871,23 @@ overflow: auto;
   display: inline-flex;
   align-items: center;
   justify-self: center;
+  transition: opacity .3s ease, transform .3s ease;
+}
+
+.footer__logo:hover{
+  opacity: .9;
+  transform: translateY(-1px);
 }
 
 .footer__logo-img{
-  height: 2rem;
+  height: 3.25rem;
   width: auto;
   object-fit: contain;
+  display: block;
+  /* Soft white badge so the logo stays readable on the coral footer */
+  background: hsla(0, 0%, 100%, .95);
+  border-radius: 50%;
+  padding: .35rem;
 }
 
 .footer__links,
@@ -1031,6 +1071,9 @@ overflow: auto;
     height: calc(var(--header-height) + 2rem);
     column-gap: 3rem;
   }
+  .nav__logo-img{
+    height: 3.25rem;
+  }
   .nav__toggle,
   .nav__close{
     display: none;
@@ -1067,10 +1110,21 @@ overflow: auto;
   }
   .home__container{
     position: relative;
-    grid-template-columns: 500px 300px;
+    grid-template-columns: 420px 1fr;
     align-items: center;
     column-gap: 4rem;
     padding-block: 3.5rem 8rem;
+  }
+  .home__brand{
+    width: 380px;
+    padding: 1.75rem;
+    box-shadow:
+      0 0 0 14px hsla(0, 0%, 100%, .35),
+      0 0 0 24px hsla(var(--hue), 90%, 60%, .32),
+      0 24px 50px hsla(var(--hue), 70%, 30%, .2);
+  }
+  .home__logo{
+    max-width: 300px;
   }
   .home__content{
     row-gap: 4rem;
@@ -1143,7 +1197,7 @@ overflow: auto;
     align-items: center;
   }
   .footer__logo-img{
-    height: 2.5rem;
+    height: 3.75rem;
   }
   .footer__links{
     column-gap: 3rem;

@@ -816,13 +816,26 @@ overflow: auto;
   cursor: pointer;
 }
 
+.contact__send:disabled{
+  opacity: .7;
+  cursor: not-allowed;
+}
+
 .contact__message{
-  position: absolute;
-  bottom: -2rem;
-  left: 0;
+  position: static;
+  margin: 0;
   font-size: var(--small-font-size);
   font-weight: var(--font-semi-bold);
   color: var(--title-color);
+  text-align: center;
+}
+
+.contact__message--success{
+  color: hsl(145, 65%, 35%);
+}
+
+.contact__message--error{
+  color: hsl(0, 75%, 45%);
 }
 
 /*=============== FOOTER ===============*/
@@ -1017,11 +1030,7 @@ overflow: auto;
   }
 
   .contact__area{
-    height: px;
-  }
-
-  .contact__message{
-    bottom: 5px;
+    height: 10rem;
   }
 
   .contact__send{

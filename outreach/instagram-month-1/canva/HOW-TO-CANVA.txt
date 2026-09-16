@@ -1,0 +1,31 @@
+CODE & SCALE — how to edit these posts in Canva
+================================================
+
+1. Go to canva.com and log in.
+2. Home → Create a design → Import file
+   (or drag the file onto the Canva home screen)
+3. Upload:
+   outreach/instagram-month-1/canva/Code-and-Scale-Month-1-Canva.pptx
+4. Canva opens one page per post. Click any text to change it.
+5. Team photos (page “Two people. One studio.”):
+   click the dark photo box → Upload → Imane / Sara photos.
+6. Lumière slides: click the placeholder → upload a screenshot
+   of your salon demo.
+7. To post: Share → Download → PNG
+   or Share → More → Instagram.
+
+Ready-to-post images (if you do not need to edit):
+   outreach/instagram-month-1/posts/
+
+Logo mark for your Canva Brand Kit:
+   outreach/instagram-month-1/canva/logo-mark.png
+
+Brand colors
+  Black  #0A0A0A
+  Navy   #1E4F8A
+  Light  #5A96D6
+  White  #FFFFFF
+  Muted  #AAB2BA
+
+Captions to paste under each post:
+   outreach/instagram-month-1.md

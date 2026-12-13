@@ -20,7 +20,7 @@ Captions to paste under each post are below.
 
 **Audience:** Montreal / Saint-Léonard business owners (salons, restaurants, shops) — not other developers.  
 **Voice:** Direct, warm, bilingual-city. Short lines. Talk like a person, not an agency brochure.  
-**Brand:** Black + navy (`#1E4F8A`) + white. Logo: bar chart + rising arrow. Never use “Crafty-Web” or “Crafty Web.”
+**Brand:** Black + navy (`#1E4F8A`) + white. Logo: code braces { } around a rising bar chart (files in `public/assets/img/brand/`). Never use “Crafty-Web” or “Crafty Web.”
 
 ---
 

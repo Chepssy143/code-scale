@@ -1,9 +1,9 @@
 {
-  "name": "craftyweb",
+  "name": "code-and-scale",
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "Crafty-Web portfolio site",
+  "description": "Code & Scale website: web design and development studio in Montréal",
   "scripts": {
     "dev": "vite",
     "start": "vite",

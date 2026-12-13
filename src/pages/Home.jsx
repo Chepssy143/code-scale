@@ -15,7 +15,7 @@ export default function Home() {
           <div className="home__perfil perfil">
             <div className="perfil__content">
               <img
-                src="/assets/img/code-scale-logo-round-trs.png"
+                src="/assets/img/brand/code-and-scale-mark.svg"
                 alt="Code & Scale"
                 className="perfil__img"
               />

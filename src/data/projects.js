@@ -42,7 +42,7 @@ export const projects = [
     href: '/portfolio-projects/06-ecommerce-product-page/index.html',
   },
   {
-    title: 'Crafty Studio',
+    title: 'Northline Studio',
     subtitle: 'Agency Landing',
     image: '/assets/img/work-5.png',
     href: '/portfolio-projects/07-agency-landing/index.html',

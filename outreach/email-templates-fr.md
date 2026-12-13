@@ -23,7 +23,7 @@ Si ça vous intéresse, je peux vous l’envoyer cette semaine. Sinon, aucun sou
 Bonne journée,
 [Ton nom]
 [Téléphone]
-[Lien portfolio / Crafty Web]
+[Lien portfolio / Code & Scale]
 
 ---
 
@@ -56,7 +56,7 @@ Merci,
 
 Print 10 copies. Bring:
 
-- Your name + Crafty Web + phone + email
+- Your name + Code & Scale + phone + email
 - 1 screenshot “before” of a generic outdated site vs “after” mock (if you have one)
 - Offer: “Audit gratuit — 3 idées pour votre site”
 - QR code to your portfolio / restaurant demo

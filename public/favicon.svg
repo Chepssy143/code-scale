@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Code &amp; Scale">
+  <title>Code &amp; Scale</title>
+  <rect width="512" height="512" rx="116" fill="#1E4F8A"/>
+  <g fill="none" stroke="#FFFFFF" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"><path d="M164 128 C126 128 120 146 120 176 L120 222 C120 244 110 256 90 256 C110 256 120 268 120 290 L120 336 C120 366 126 384 164 384"/><path d="M348 128 C386 128 392 146 392 176 L392 222 C392 244 402 256 422 256 C402 256 392 268 392 290 L392 336 C392 366 386 384 348 384"/></g>
+  <rect x="184" y="280" width="40" height="64" rx="9" fill="#8DB2E6"/>
+  <rect x="236" y="240" width="40" height="104" rx="9" fill="#8DB2E6"/>
+  <rect x="288" y="194" width="40" height="150" rx="9" fill="#8DB2E6"/>
+  <path d="M178 300 L236 246 L272 270 L322 206" fill="none" stroke="#FFFFFF" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M342.9 179.2 L341.9 229.2 L294.7 192.3 Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="6" stroke-linejoin="round"/>
+</svg>

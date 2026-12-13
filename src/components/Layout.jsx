@@ -35,10 +35,11 @@ export default function Layout() {
         <nav className="nav container">
           <Link to="/" className="nav__logo">
             <img
-              src="/assets/img/code-scale-logo-round-trs.png"
-              alt="Code & Scale"
+              src="/assets/img/brand/code-and-scale-mark.svg"
+              alt=""
               className="nav__logo-img"
             />
+            <span className="nav__logo-text">Code &amp; Scale</span>
           </Link>
 
           <div className={`nav__menu ${menuOpen ? 'show-menu' : ''}`} id="nav-menu">

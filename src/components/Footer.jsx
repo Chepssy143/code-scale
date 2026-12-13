@@ -7,10 +7,11 @@ export default function Footer() {
         <div className="footer__content grid">
           <Link to="/" className="footer__logo">
             <img
-              src="/assets/img/code-scale-logo-round-trs.png"
-              alt="Code & Scale"
+              src="/assets/img/brand/code-and-scale-mark.svg"
+              alt=""
               className="footer__logo-img"
             />
+            <span className="footer__logo-text">Code &amp; Scale</span>
           </Link>
 
           <ul className="footer__links">
@@ -48,7 +49,7 @@ export default function Footer() {
           </div>
         </div>
 
-        <span className="footer__copy">&#169; All Rights Reserved By Code &amp; Scale</span>
+        <span className="footer__copy">&#169; {new Date().getFullYear()} Code &amp; Scale. All rights reserved.</span>
       </div>
     </footer>
   )

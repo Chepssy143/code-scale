@@ -310,6 +310,8 @@ body.dark-theme{
 .nav__logo{
   display: inline-flex;
   align-items: center;
+  column-gap: .6rem;
+  color: var(--white-color);
   transition: opacity .3s ease, transform .3s ease;
 }
 
@@ -319,10 +321,16 @@ body.dark-theme{
 }
 
 .nav__logo-img{
-  height: 2.75rem;
+  height: 2.5rem;
   width: auto;
   object-fit: contain;
   display: block;
+}
+
+.nav__logo-text{
+  font-weight: var(--font-semi-bold);
+  font-size: 1.05rem;
+  white-space: nowrap;
 }
 
 .nav__toggle,
@@ -861,6 +869,7 @@ overflow: auto;
 .footer__logo{
   display: inline-flex;
   align-items: center;
+  column-gap: .75rem;
   justify-self: center;
   transition: opacity .3s ease, transform .3s ease;
 }
@@ -871,10 +880,16 @@ overflow: auto;
 }
 
 .footer__logo-img{
-  height: 3.25rem;
+  height: 3rem;
   width: auto;
   object-fit: contain;
   display: block;
+}
+
+.footer__logo-text{
+  font-weight: var(--font-semi-bold);
+  font-size: 1.25rem;
+  white-space: nowrap;
 }
 
 .footer__links,
@@ -1221,4 +1236,8 @@ overflow: auto;
   .home__rectangle{
     width: 40vw;
   }
+}
+/*=============== BRAND MARK IN HOME HERO ===============*/
+.home__perfil .perfil__img{
+  padding: 14%;
 }

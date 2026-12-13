@@ -1,0 +1,14 @@
+# Netlify build settings for the Code & Scale site (Vite + React).
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "20"
+
+# Send every route (/about, /work, /contact) to the React app.
+# Real files in public/ (portfolio demos, images) are still served first.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

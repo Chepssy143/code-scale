@@ -17,7 +17,7 @@ export const teamMembers = [
   },
   {
     name: 'Sara Lachkar',
-    profession: 'arketing & Brand Strategist',
+    profession: 'Marketing & Brand Strategist',
     description: 'Focused on building impactful brands and creating data-driven marketing strategies that connect businesses with their audience.',
     highlight: ['brand strategy', 'digital marketing', 'audience growth'],
     skills: ['SEO',

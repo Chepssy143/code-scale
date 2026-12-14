@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 480" width="700" height="480">
+<rect width="700" height="480" rx="18" fill="#0a0a0f"/>
+<path d="M18 0h664a18 18 0 0 1 18 18v26H0V18A18 18 0 0 1 18 0z" fill="#15151c"/>
+<circle cx="26" cy="22" r="6" fill="#ff5f57"/>
+<circle cx="46" cy="22" r="6" fill="#febc2e"/>
+<circle cx="66" cy="22" r="6" fill="#28c840"/>
+<rect x="200" y="11" width="300" height="22" rx="11" fill="#0a0a0f" opacity=".7"/>
+<text x="350" y="27" font-family="Syne, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="500" fill="#ffffff" text-anchor="middle">designforward.events</text>
+<text x="48" y="150" font-family="Syne, 'Helvetica Neue', Arial, sans-serif" font-size="52" font-weight="700" fill="#ffffff" text-anchor="start">DESIGN FORWARD</text>
+<text x="48" y="190" font-family="Syne, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="500" fill="#00ff88" text-anchor="start">2026 · Conference</text>
+<rect x="48" y="222" width="104" height="90" rx="12" fill="#15151c"/>
+<text x="100" y="270" font-family="Syne, 'Helvetica Neue', Arial, sans-serif" font-size="34" font-weight="700" fill="#00ff88" text-anchor="middle">42</text>
+<text x="100" y="296" font-family="Syne, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="500" fill="#ffffff" text-anchor="middle">DAYS</text>
+<rect x="168" y="222" width="104" height="90" rx="12" fill="#15151c"/>
+<text x="220" y="270" font-family="Syne, 'Helvetica Neue', Arial, sans-serif" font-size="34" font-weight="700" fill="#00ff88" text-anchor="middle">08</text>
+<text x="220" y="296" font-family="Syne, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="500" fill="#ffffff" text-anchor="middle">HRS</text>
+<rect x="288" y="222" width="104" height="90" rx="12" fill="#15151c"/>
+<text x="340" y="270" font-family="Syne, 'Helvetica Neue', Arial, sans-serif" font-size="34" font-weight="700" fill="#00ff88" text-anchor="middle">15</text>
+<text x="340" y="296" font-family="Syne, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="500" fill="#ffffff" text-anchor="middle">MIN</text>
+<rect x="48" y="350" width="200" height="48" rx="24" fill="#00ff88"/>
+<rect x="440" y="222" width="212" height="210" rx="12" fill="#15151c"/>
+<rect x="460" y="246" width="150" height="10" rx="5" fill="#ffffff" opacity=".35"/>
+<rect x="460" y="290" width="138" height="10" rx="5" fill="#ffffff" opacity=".35"/>
+<rect x="460" y="334" width="126" height="10" rx="5" fill="#ffffff" opacity=".35"/>
+<rect x="460" y="378" width="114" height="10" rx="5" fill="#ffffff" opacity=".35"/>
+</svg>

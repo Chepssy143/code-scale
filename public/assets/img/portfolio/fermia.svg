@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 480" width="700" height="480">
+<rect width="700" height="480" rx="18" fill="#10181a"/>
+<path d="M18 0h664a18 18 0 0 1 18 18v26H0V18A18 18 0 0 1 18 0z" fill="#18242a"/>
+<circle cx="26" cy="22" r="6" fill="#ff5f57"/>
+<circle cx="46" cy="22" r="6" fill="#febc2e"/>
+<circle cx="66" cy="22" r="6" fill="#28c840"/>
+<rect x="200" y="11" width="300" height="22" rx="11" fill="#10181a" opacity=".7"/>
+<text x="350" y="27" font-family="Syne, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="500" fill="#e6f2ef" text-anchor="middle">fermia · dashboard</text>
+<text x="48" y="104" font-family="Syne, 'Helvetica Neue', Arial, sans-serif" font-size="32" font-weight="600" fill="#e6f2ef" text-anchor="start">Fermia</text>
+<text x="48" y="132" font-family="Syne, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="500" fill="#e6f2ef" text-anchor="start">Smart fermentation lab</text>
+<rect x="48" y="160" width="188" height="100" rx="12" fill="#18242a"/>
+<text x="66" y="192" font-family="Syne, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="500" fill="#e6f2ef" text-anchor="start">Temp</text>
+<text x="66" y="238" font-family="Syne, 'Helvetica Neue', Arial, sans-serif" font-size="34" font-weight="700" fill="#3ccf91" text-anchor="start">38.5°</text>
+<rect x="256" y="160" width="188" height="100" rx="12" fill="#18242a"/>
+<text x="274" y="192" font-family="Syne, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="500" fill="#e6f2ef" text-anchor="start">Humidity</text>
+<text x="274" y="238" font-family="Syne, 'Helvetica Neue', Arial, sans-serif" font-size="34" font-weight="700" fill="#3ccf91" text-anchor="start">61%</text>
+<rect x="464" y="160" width="188" height="100" rx="12" fill="#18242a"/>
+<text x="482" y="192" font-family="Syne, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="500" fill="#e6f2ef" text-anchor="start">Air</text>
+<text x="482" y="238" font-family="Syne, 'Helvetica Neue', Arial, sans-serif" font-size="34" font-weight="700" fill="#3ccf91" text-anchor="start">OK</text>
+<rect x="48" y="280" width="604" height="160" rx="12" fill="#18242a"/>
+<polyline points="68,400 116,359 164,318 212,367 260,326 308,375 356,334 404,293 452,342 500,301 548,350 596,309" fill="none" stroke="#3ccf91" stroke-width="4" stroke-linejoin="round"/>
+</svg>

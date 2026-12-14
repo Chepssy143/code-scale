@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 480" width="700" height="480">
+<rect width="700" height="480" rx="18" fill="#eadccb"/>
+<rect x="250" y="40" width="200" height="400" rx="30" fill="#2a1c16"/>
+<rect x="262" y="52" width="176" height="376" rx="22" fill="#f3eadf"/>
+<text x="350" y="96" font-family="Syne, 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="600" fill="#2a1c16" text-anchor="middle">Lien</text>
+<rect x="274" y="120" width="72" height="80" rx="14" fill="#d97868" opacity=".85"/>
+<rect x="354" y="120" width="72" height="80" rx="14" fill="#6f845f" opacity=".85"/>
+<rect x="274" y="210" width="72" height="80" rx="14" fill="#f0c7bb" opacity=".85"/>
+<rect x="354" y="210" width="72" height="80" rx="14" fill="#d97868" opacity=".85"/>
+<rect x="274" y="302" width="152" height="54" rx="14" fill="#eadccb"/>
+<circle cx="300" cy="329" r="12" fill="#d97868"/>
+<rect x="320" y="322" width="90" height="8" rx="4" fill="#2a1c16" opacity=".35"/>
+<text x="350" y="400" font-family="Syne, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="500" fill="#2a1c16" text-anchor="middle">Shared widgets</text>
+<rect x="70" y="120" width="130" height="240" rx="18" fill="#f3eadf" opacity=".7"/>
+<rect x="86" y="140" width="98" height="60" rx="10" fill="#d97868" opacity=".5"/>
+<rect x="86" y="212" width="98" height="8" rx="4" fill="#2a1c16" opacity=".25"/>
+<rect x="86" y="228" width="70" height="8" rx="4" fill="#2a1c16" opacity=".25"/>
+<rect x="500" y="120" width="130" height="240" rx="18" fill="#f3eadf" opacity=".7"/>
+<rect x="516" y="140" width="98" height="60" rx="10" fill="#d97868" opacity=".5"/>
+<rect x="516" y="212" width="98" height="8" rx="4" fill="#2a1c16" opacity=".25"/>
+<rect x="516" y="228" width="70" height="8" rx="4" fill="#2a1c16" opacity=".25"/>
+</svg>

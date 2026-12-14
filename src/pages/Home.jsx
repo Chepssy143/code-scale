@@ -3,7 +3,7 @@ import ServiceCard from '../components/ServiceCard'
 import WorkCard from '../components/WorkCard'
 import TestimonialSlider from '../components/TestimonialSlider'
 import { services } from '../data/services'
-import { projects } from '../data/projects'
+import { featuredProjects } from '../data/projects'
 
 export default function Home() {
   return (
@@ -62,9 +62,15 @@ export default function Home() {
         </h2>
 
         <div className="work__container container grid">
-          {projects.map((project) => (
-            <WorkCard key={project.title + project.image} {...project} />
+          {featuredProjects.map((project) => (
+            <WorkCard key={project.slug} {...project} />
           ))}
+        </div>
+
+        <div className="work__cta container">
+          <Link to="/work" className="button">
+            See the full portfolio
+          </Link>
         </div>
       </section>
 

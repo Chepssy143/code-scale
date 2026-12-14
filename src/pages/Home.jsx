@@ -5,6 +5,9 @@ import TestimonialSlider from '../components/TestimonialSlider'
 import { services } from '../data/services'
 import { projects } from '../data/projects'
 
+// Hidden until real client reviews replace the placeholders in src/data/testimonials.js
+const SHOW_TESTIMONIALS = false
+
 export default function Home() {
   return (
     <>
@@ -68,14 +71,16 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="testimonial section">
-        <h2 className="section__title">
-          What They Say <br />
-          About Us?
-        </h2>
+      {SHOW_TESTIMONIALS && (
+        <section className="testimonial section">
+          <h2 className="section__title">
+            What They Say <br />
+            About Us?
+          </h2>
 
-        <TestimonialSlider />
-      </section>
+          <TestimonialSlider />
+        </section>
+      )}
 
       <section className="contact section">
         <div className="contact__container container grid">
